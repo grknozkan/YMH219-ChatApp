@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatApp.Common", "src\ChatA
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatApp.Server", "src\ChatApp.Server\ChatApp.Server.csproj", "{9D336756-E006-4C51-B2C1-2B249A005527}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatApp.Client", "src\ChatApp.Client\ChatApp.Client.csproj", "{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -43,6 +45,18 @@ Global
 		{9D336756-E006-4C51-B2C1-2B249A005527}.Release|x64.Build.0 = Release|Any CPU
 		{9D336756-E006-4C51-B2C1-2B249A005527}.Release|x86.ActiveCfg = Release|Any CPU
 		{9D336756-E006-4C51-B2C1-2B249A005527}.Release|x86.Build.0 = Release|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Debug|x64.Build.0 = Debug|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Debug|x86.Build.0 = Debug|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Release|x64.ActiveCfg = Release|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Release|x64.Build.0 = Release|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Release|x86.ActiveCfg = Release|Any CPU
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -50,5 +64,6 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{87A90DFB-AD51-4BC4-914B-C0C058DBF6A5} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{9D336756-E006-4C51-B2C1-2B249A005527} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{01D055D1-EB80-4CBA-AF7D-CAFB96CB9D51} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 	EndGlobalSection
 EndGlobal
