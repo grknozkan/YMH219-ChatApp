@@ -7,7 +7,7 @@ namespace ChatApp.Launcher
     internal static class Program
     {
         /// <summary>
-        ///  The main entry point for the application.
+        /// Uygulamanın ana giriş noktası.
         /// </summary>
         [STAThread]
         static void Main()
