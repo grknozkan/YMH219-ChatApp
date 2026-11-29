@@ -8,7 +8,7 @@
 ## 👨‍🎓 Öğrenci Bilgileri
 
 - **Adı Soyadı:** Gürkan Özkan
-- **Öğrenci Numarası:** *(Öğrenci Numaranızı Buraya Ekleyiniz)*
+- **Öğrenci Numarası:** 250542023
 - **GitHub Kullanıcı Adı:** [@grknozkan](https://github.com/grknozkan)
 - **Ders:** Nesne Tabanlı Programlama (YMH 219)
 - **Teslim Tarihi:** 30 Kasım 2026
@@ -19,15 +19,15 @@
 
 Bu proje, C# ve .NET Windows Forms ortamında nesne tabanlı programlama (OOP) ve ağ programlama ilkeleri kullanılarak geliştirilmiş çok kullanıcılı bir **İstemci-Sunucu (Client-Server) Chat Uygulaması**dır.
 
-Uygulama, yerel makinede (localhost) veya aynı yerel alan ağındaki (LAN) farklı bilgisayarlar arasında TCP/IP soket haberleşmesi üzerinden güvenli, kesintisiz ve eş zamanlı metin tabanlı mesajlaşma sağlar. Sunucu tarafı çoklu istemci bağlantılarını eş zamanlı olarak yönetebilir, istemcileri listeleyebilir, sistem loglarını tutabilir ve yönetici duyuruları yapabilir. İstemci tarafı ise odaya katılım, genel sohbet, fısıltı (özel mesaj) gönderme ve sohbet geçmişini dosyaya kaydetme işlevlerini barındırır.
+Uygulama, yerel makinede (localhost) veya aynı yerel alan ağındaki (LAN) farklı bilgisayarlar arasında TCP/IP soket haberleşmesi üzerinden eş zamanlı metin tabanlı mesajlaşma sağlar. Sunucu tarafı çoklu istemci bağlantılarını eş zamanlı olarak yönetebilir, istemcileri listeleyebilir, sistem loglarını tutabilir ve yönetici duyuruları yapabilir. İstemci tarafı ise odaya katılım, genel sohbet, fısıltı (özel mesaj) gönderme ve sohbet geçmişini dosyaya kaydetme işlevlerini barındırır.
 
 ---
 
 ## 🛠 Kullanılan Teknolojiler ve Kütüphaneler
 
 - **Geliştirme Ortamı:** Visual Studio 2022 / VS Code / .NET CLI
-- **Programlama Dili:** C# 12 / C# 13
-- **Hedef Çatı (.NET Framework):** .NET 10.0-windows / .NET 8.0-windows (C# Windows Forms)
+- **Programlama Dili:** C#
+- **Hedef Çatı:** .NET 10.0-windows (`net10.0-windows`, C# Windows Forms)
 - **Ağ Programlama Kütüphaneleri:**
   - `System.Net.Sockets.TcpListener` (Sunucu dinleme ve bağlantı kabulü)
   - `System.Net.Sockets.TcpClient` (İstemci soket bağlantısı)
